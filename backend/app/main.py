@@ -19,3 +19,8 @@ app.add_middleware(
 )
 
 app.include_router(mortgage.router, prefix="/api")
+
+
+@app.get("/")
+def root():
+    return {"message": "Mortgage Calculator API is running"}
